@@ -44,6 +44,13 @@ I'm an MCA student passionate about software development, programming, and emerg
 - Python-based expense management application.
 - Add, update and delete expenses.
 - Search expenses by date range and calculate totals.
+  
+### 3. Health Insurance Management System
+- Developed using C# and .NET.
+- A software application for managing health insurance-related information.
+- Focused on application development using .NET technologies.
+- Tech Stack: C#, .NET
+
 
 ---
 
