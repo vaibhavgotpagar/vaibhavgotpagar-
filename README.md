@@ -70,10 +70,6 @@ I'm an MCA student passionate about software development, programming, and emerg
 
 ---
 
-⭐ Thanks for visiting my profile!
-
----
-
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar&show_icons=true&theme=tokyonight)
