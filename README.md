@@ -71,3 +71,36 @@ I'm an MCA student passionate about software development, programming, and emerg
 ---
 
 ⭐ Thanks for visiting my profile!
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgotpagar&layout=compact&theme=tokyonight)
+
+---
+
+## 👨‍💻 Thanks for Visiting!
+
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgotpagar&layout=compact&theme=tokyonight)
+
+---
+
+## 👨‍💻 Thanks for Visiting!
+
+⭐ Feel free to explore my repositories and projects.
+
+
